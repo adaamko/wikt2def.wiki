@@ -42,6 +42,10 @@
 
 152 -> is being acquired by > is paying for
 
+154 -> A is winning without B > B is player for A
+
+ 
+
 ## Not found in definitions
 
 86 -> is explaining in > is describing in
@@ -55,6 +59,10 @@
 123 -> A is going to invade B > B is being attacked by A
 
 127 -> A is trouncing B > B is conceding A
+
+158 -> is conceding to > is losing to
+
+162 -> is bashing > is beating
 
 ## Examples of finding entailment
 

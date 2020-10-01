@@ -1,8 +1,20 @@
+# False positives
+
+15 -> is country followed by > is following 
+
+74 -> is scoring to lead > is having to lead
+
+173 -> B is submitting to A > A is giving to B
+
+175 -> A is serving a director of B > A is director of B
+
+# False negatives
+
 ## Problematic
 
-30 -> is center of -> is heart of - 
+30 -> is center of > is heart of - 
 
-38 -> is finishing in -> is teaming in -
+38 -> is finishing in > is teaming in -
 
 39 -> A is being attacked by B -> B launches war against A
 
@@ -64,7 +76,7 @@
 
 162 -> is bashing > is beating
 
-## Examples of finding entailment
+# Examples of finding entailment
 
 These are examples, where the expand method was needed
 
